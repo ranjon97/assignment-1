@@ -231,3 +231,40 @@ li{
     gap: 6px;
     background-color: #469165; border-color: #469165;
 }
+
+.footer{
+    background: #001931;
+    padding: 60px 0 0;
+}
+
+.footer-top{
+    display: flex;
+    gap: 24px;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.f-social-title{
+    font-size: 20px;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.footer-social-icon-list{
+    display: flex;
+    gap: 16px;
+
+}
+
+.footer-right{
+    width: 20%;
+}
+
+.copy-right-text{
+    text-align: center;
+    font-size: 16px;
+    color: #fff;
+    padding: 24px 0 12px;
+}
